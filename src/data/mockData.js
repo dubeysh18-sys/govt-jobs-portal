@@ -1,0 +1,333 @@
+export const currentUser = {
+  name: 'Alex',
+  email: 'alex.sharma@gmail.com',
+  qualification: 'Postgraduate',
+  subject: 'Chemistry',
+  state: 'Uttar Pradesh',
+  category: 'General',
+};
+
+export const actionAlerts = [
+  {
+    id: 1,
+    type: 'admit_card',
+    title: 'Admit Card Released: CGL Tier 1',
+    badge: 'ACTION REQUIRED',
+    badgeType: 'danger',
+    date: 'Exam in 5 days',
+    cta: 'Download',
+    icon: 'shield',
+  },
+  {
+    id: 2,
+    type: 'deadline',
+    title: 'UPSC CSE Application Closing',
+    badge: 'DEADLINE',
+    badgeType: 'warning',
+    date: 'Closes in 2 days',
+    cta: 'Apply Now',
+    icon: 'clock',
+  },
+  {
+    id: 3,
+    type: 'result',
+    title: 'RRB NTPC 2023 Result Declared',
+    badge: 'NEW',
+    badgeType: 'primary',
+    date: 'Published today',
+    cta: 'View Result',
+    icon: 'trophy',
+  },
+];
+
+export const activeTrackers = [
+  {
+    id: 'ssc-si-2024',
+    title: 'Sub-Inspector 2024',
+    org: 'Staff Selection Commission',
+    phase: 'Application Phase',
+    progress: 60,
+    daysLeft: 12,
+  },
+  {
+    id: 'upsc-cse-2024',
+    title: 'Civil Services (Prelims)',
+    org: 'Union Public Service Commission',
+    phase: 'Awaiting Notification',
+    progress: 20,
+    daysLeft: 45,
+  },
+  {
+    id: 'rrb-ntpc-2023',
+    title: 'RRB NTPC 2023',
+    org: 'Railway Recruitment Board',
+    phase: 'Results Declared',
+    progress: 100,
+    daysLeft: 0,
+  },
+];
+
+export const exams = [
+  {
+    id: 'upsc-cse-2024',
+    title: 'UPSC Civil Services 2024',
+    dept: 'UPSC',
+    org: 'Union Public Service Commission',
+    totalVacancies: 1056,
+    currentPhase: 'Application',
+    category: 'Central',
+    qualification: 'Graduate',
+    stages: [
+      { name: 'Notification Released', date: 'Feb 14, 2024', status: 'completed' },
+      { name: 'Application Form', date: 'Mar 15, 2024', status: 'active', closesIn: '2 Days', description: 'Submit your application and fee before the deadline. Late submissions are not accepted.' },
+      { name: 'Admit Card', date: 'Expected: May 2024', status: 'upcoming' },
+      { name: 'Preliminary Examination', date: 'May 26, 2024', status: 'upcoming' },
+      { name: 'Final Result', date: 'To be announced', status: 'upcoming' },
+    ],
+  },
+  {
+    id: 'ssc-cgl-2024',
+    title: 'SSC CGL 2024',
+    dept: 'SSC',
+    org: 'Staff Selection Commission',
+    totalVacancies: 7500,
+    currentPhase: 'Exam',
+    category: 'Central',
+    qualification: 'Graduate',
+    stages: [
+      { name: 'Notification Released', date: 'Jan 10, 2024', status: 'completed' },
+      { name: 'Application Form', date: 'Feb 28, 2024', status: 'completed' },
+      { name: 'Admit Card', date: 'Sep 1, 2024', status: 'completed' },
+      { name: 'Tier 1 Examination', date: 'Sep 17, 2024', status: 'active', closesIn: '5 Days', description: 'Tier 1 examination will be conducted in CBT mode across multiple shifts.' },
+      { name: 'Final Result', date: 'To be announced', status: 'upcoming' },
+    ],
+  },
+  {
+    id: 'ssc-si-2024',
+    title: 'SSC SI (CPO) 2024',
+    dept: 'SSC',
+    org: 'Staff Selection Commission',
+    totalVacancies: 4187,
+    currentPhase: 'Application',
+    category: 'Central',
+    qualification: 'Graduate',
+    stages: [
+      { name: 'Notification Released', date: 'Mar 1, 2024', status: 'completed' },
+      { name: 'Application Form', date: 'Apr 15, 2024', status: 'active', closesIn: '12 Days', description: 'Apply online through the SSC official portal.' },
+      { name: 'Admit Card', date: 'Expected: Jul 2024', status: 'upcoming' },
+      { name: 'Paper I Examination', date: 'Aug 2024', status: 'upcoming' },
+      { name: 'Final Result', date: 'To be announced', status: 'upcoming' },
+    ],
+  },
+  {
+    id: 'rrb-ntpc-2023',
+    title: 'RRB NTPC 2023',
+    dept: 'RRB',
+    org: 'Railway Recruitment Board',
+    totalVacancies: 35281,
+    currentPhase: 'Result',
+    category: 'Railway',
+    qualification: 'Graduate',
+    stages: [
+      { name: 'Notification Released', date: 'Feb 28, 2023', status: 'completed' },
+      { name: 'Application Form', date: 'Apr 20, 2023', status: 'completed' },
+      { name: 'Admit Card', date: 'Aug 15, 2023', status: 'completed' },
+      { name: 'CBT 1 Examination', date: 'Sep 2023', status: 'completed' },
+      { name: 'Result', date: 'Oct 15, 2024', status: 'completed' },
+    ],
+  },
+  {
+    id: 'ibps-po-2024',
+    title: 'IBPS PO 2024',
+    dept: 'IBPS',
+    org: 'Institute of Banking Personnel Selection',
+    totalVacancies: 3049,
+    currentPhase: 'Notification',
+    category: 'Banking',
+    qualification: 'Graduate',
+    stages: [
+      { name: 'Notification Released', date: 'Aug 1, 2024', status: 'active', closesIn: 'Now', description: 'Official notification released. Registration will begin shortly.' },
+      { name: 'Application Form', date: 'Expected: Aug 2024', status: 'upcoming' },
+      { name: 'Admit Card', date: 'Expected: Oct 2024', status: 'upcoming' },
+      { name: 'Prelims Examination', date: 'Oct 2024', status: 'upcoming' },
+      { name: 'Final Result', date: 'To be announced', status: 'upcoming' },
+    ],
+  },
+  {
+    id: 'up-psc-2024',
+    title: 'UP PCS 2024',
+    dept: 'UPPSC',
+    org: 'Uttar Pradesh Public Service Commission',
+    totalVacancies: 220,
+    currentPhase: 'Exam',
+    category: 'State',
+    qualification: 'Graduate',
+    stages: [
+      { name: 'Notification Released', date: 'Mar 20, 2024', status: 'completed' },
+      { name: 'Application Form', date: 'May 10, 2024', status: 'completed' },
+      { name: 'Admit Card', date: 'Sep 5, 2024', status: 'completed' },
+      { name: 'Prelims Examination', date: 'Sep 22, 2024', status: 'active', description: 'Prelims will be conducted across UP.' },
+      { name: 'Final Result', date: 'To be announced', status: 'upcoming' },
+    ],
+  },
+];
+
+export const jobs = [
+  {
+    id: 'job-1',
+    title: 'Assistant Section Officer',
+    org: 'Ministry of Home Affairs',
+    vacancies: 120,
+    qualification: 'Graduate',
+    subject: 'Any',
+    ageLimit: '18-27',
+    applicationStart: '2024-03-01',
+    applicationDeadline: '2024-04-15',
+    region: 'Central',
+    category: 'Central Government',
+    status: 'open',
+  },
+  {
+    id: 'job-2',
+    title: 'Junior Engineer (Civil)',
+    org: 'Indian Railways',
+    vacancies: 2500,
+    qualification: 'Diploma',
+    subject: 'Engineering',
+    ageLimit: '18-32',
+    applicationStart: '2024-02-15',
+    applicationDeadline: '2024-03-25',
+    region: 'Central',
+    category: 'Railway',
+    status: 'closing',
+  },
+  {
+    id: 'job-3',
+    title: 'Probationary Officer',
+    org: 'State Bank of India',
+    vacancies: 2000,
+    qualification: 'Graduate',
+    subject: 'Any',
+    ageLimit: '21-30',
+    applicationStart: '2024-04-01',
+    applicationDeadline: '2024-05-10',
+    region: 'Central',
+    category: 'Banking',
+    status: 'open',
+  },
+  {
+    id: 'job-4',
+    title: 'Constable (GD)',
+    org: 'Central Armed Police Forces',
+    vacancies: 26000,
+    qualification: '10th Pass',
+    subject: 'Any',
+    ageLimit: '18-23',
+    applicationStart: '2024-01-20',
+    applicationDeadline: '2024-03-01',
+    region: 'Central',
+    category: 'Defense',
+    status: 'closed',
+  },
+  {
+    id: 'job-5',
+    title: 'PGT Chemistry',
+    org: 'Kendriya Vidyalaya Sangathan',
+    vacancies: 340,
+    qualification: 'Postgraduate',
+    subject: 'Chemistry',
+    ageLimit: '27-40',
+    applicationStart: '2024-03-10',
+    applicationDeadline: '2024-04-20',
+    region: 'Central',
+    category: 'Teaching',
+    status: 'open',
+  },
+  {
+    id: 'job-6',
+    title: 'Sub Inspector',
+    org: 'Delhi Police',
+    vacancies: 800,
+    qualification: 'Graduate',
+    subject: 'Any',
+    ageLimit: '20-25',
+    applicationStart: '2024-02-20',
+    applicationDeadline: '2024-03-30',
+    region: 'Central',
+    category: 'Police',
+    status: 'open',
+  },
+  {
+    id: 'job-7',
+    title: 'Management Trainee',
+    org: 'BHEL',
+    vacancies: 150,
+    qualification: 'Graduate',
+    subject: 'Engineering',
+    ageLimit: '21-30',
+    applicationStart: '2024-03-05',
+    applicationDeadline: '2024-04-05',
+    region: 'Central',
+    category: 'PSU',
+    status: 'open',
+  },
+  {
+    id: 'job-8',
+    title: 'Revenue Inspector',
+    org: 'Government of Maharashtra',
+    vacancies: 450,
+    qualification: 'Graduate',
+    subject: 'Any',
+    ageLimit: '18-38',
+    applicationStart: '2024-03-15',
+    applicationDeadline: '2024-05-01',
+    region: 'State',
+    category: 'State Government',
+    status: 'open',
+  },
+];
+
+export const calendarEvents = [
+  { date: '2024-10-04', title: 'SSC CGL Application Closes', type: 'deadline', examId: 'ssc-cgl-2024' },
+  { date: '2024-10-12', title: 'SSC CGL Tier 1 Exam', type: 'exam', examId: 'ssc-cgl-2024', time: 'Shift 2: 14:00 - 16:00' },
+  { date: '2024-10-12', title: 'UPSC CSE Application', type: 'deadline', examId: 'upsc-cse-2024', time: 'Deadline at 23:59' },
+  { date: '2024-10-18', title: 'IBPS PO Notification', type: 'notification', examId: 'ibps-po-2024' },
+  { date: '2024-10-22', title: 'UP PCS Prelims', type: 'exam', examId: 'up-psc-2024' },
+  { date: '2024-10-28', title: 'RRB NTPC Result', type: 'result', examId: 'rrb-ntpc-2023' },
+  { date: '2024-11-05', title: 'SSC SI Application Start', type: 'notification', examId: 'ssc-si-2024' },
+  { date: '2024-11-15', title: 'IBPS PO Prelims', type: 'exam', examId: 'ibps-po-2024' },
+];
+
+export const downloads = {
+  officialDocs: [
+    { id: 'd1', name: 'SSC_CGL_2024_Official_Notification.pdf', size: '3.2 MB', examId: 'ssc-cgl-2024' },
+    { id: 'd2', name: 'UPSC_Prelims_Syllabus_Detailed.pdf', size: '1.8 MB', examId: 'upsc-cse-2024' },
+    { id: 'd3', name: 'RRB_NTPC_Exam_Pattern_Guide.pdf', size: '4.5 MB', examId: 'rrb-ntpc-2023' },
+    { id: 'd4', name: 'IBPS_PO_2024_Advertisement.pdf', size: '2.1 MB', examId: 'ibps-po-2024' },
+    { id: 'd5', name: 'SSC_SI_CPO_Recruitment_Rules.pdf', size: '1.5 MB', examId: 'ssc-si-2024' },
+  ],
+  admitCards: [
+    { id: 'a1', name: 'SSC_CGL_Tier1_Admit_Card.pdf', size: '0.8 MB', examId: 'ssc-cgl-2024' },
+    { id: 'a2', name: 'UP_PCS_Prelims_Hall_Ticket.pdf', size: '0.6 MB', examId: 'up-psc-2024' },
+  ],
+  results: [
+    { id: 'r1', name: 'RRB_NTPC_2023_Final_Result.pdf', size: '12.4 MB', examId: 'rrb-ntpc-2023' },
+    { id: 'r2', name: 'SSC_CGL_2023_Merit_List.pdf', size: '5.8 MB', examId: 'ssc-cgl-2024' },
+  ],
+};
+
+export const categories = [
+  'All', 'Central Govt', 'State Govt', 'Banking', 'Railway', 'Defense', 'Teaching', 'PSU', 'Police'
+];
+
+export const qualifications = [
+  '10th Pass', '12th Pass', 'Diploma', 'ITI', 'Graduate', 'Postgraduate'
+];
+
+export const subjects = [
+  'Any', 'Chemistry', 'Physics', 'Commerce', 'Engineering', 'Medical', 'Arts', 'Mathematics'
+];
+
+export const regions = ['Central', 'State'];
+
+export const statuses = ['Upcoming', 'Applications Open', 'Deadline Passed', 'Results Declared'];
